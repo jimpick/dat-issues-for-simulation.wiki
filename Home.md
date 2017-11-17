@@ -1,3 +1,5 @@
+This wiki page is for collecting notes on network-related problems that might be useful to simulate using virtual machines.
+
 # Issues to simulate
 
 * hashbase.io timeout problem (see irc #dat channel)
@@ -6,4 +8,20 @@
 
 ## [datproject/dat](https://github.com/datproject/dat/issues)
 
-## 
+* TODO: dig for simulation-worthy issues
+
+## [datproject/dat-node](https://github.com/datproject/dat-node/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [beakerbrowser/beaker](https://github.com/beakerbrowser/beaker/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [mafintosh/hyperdrive](https://github.com/mafintosh/hyperdrive/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [mafintosh/hypercore](https://github.com/mafintosh/hypercore/issues)
+
+* TODO: dig for simulation-worthy issues
