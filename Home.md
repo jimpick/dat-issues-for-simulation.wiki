@@ -85,3 +85,44 @@ This wiki page is for collecting notes on network-related problems that might be
 ## [beakerbrowser/hashbase](https://github.com/beakerbrowser/hashbase/issues)
 
 * TODO: dig for simulation-worthy issues
+
+## [joehand/dat-push](https://github.com/joehand/dat-push/issues)
+
+* No issues
+
+## [joehand/hyperdrive-http](https://github.com/joehand/hyperdrive-http/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [datproject/dat-desktop](https://github.com/datproject/dat-desktop/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [datproject/datBase](https://github.com/datproject/datBase/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [creationix/drop-dat](https://github.com/creationix/drop-dat/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [codeforscience/sciencefair](https://github.com/codeforscience/sciencefair/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [mafintosh/hyperirc](https://github.com/mafintosh/hyperirc/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [mafintosh/hypercore-archiver-bot](https://github.com/mafintosh/hypercore-archiver-bot/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [joehand/hypercore-archiver-ws](https://github.com/joehand/hypercore-archiver-ws/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [datprotocol/hypercloud](https://github.com/datprotocol/hypercloud/issues)
+
+* TODO: dig for simulation-worthy issues
+
