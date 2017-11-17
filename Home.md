@@ -38,6 +38,10 @@ This wiki page is for collecting notes on network-related problems that might be
 
 * TODO: dig for simulation-worthy issues
 
+## [mafintosh/discovery-server](https://github.com/mafintosh/discovery-server/issues)
+
+* TODO: dig for simulation-worthy issues
+
 ## [mafintosh/discovery-swarm](https://github.com/mafintosh/discovery-swarm/issues)
 
 * TODO: dig for simulation-worthy issues
@@ -46,3 +50,38 @@ This wiki page is for collecting notes on network-related problems that might be
 
 * TODO: dig for simulation-worthy issues
 
+## [mafintosh/multicast-dns](https://github.com/mafintosh/multicast-dns/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [mafintosh/hypercore-protocol](https://github.com/mafintosh/hypercore-protocol/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [mafintosh/hypercore-archiver](https://github.com/mafintosh/hypercore-archiver/issues)
+
+* No issues
+
+## [mafintosh/hypercored](https://github.com/mafintosh/hypercored/issues)
+
+* No issues
+
+## [mafintosh/hyperdht](https://github.com/mafintosh/hyperdht/issues)
+
+* No issues
+
+## [mafintosh/webrtc-swarm](https://github.com/mafintosh/webrtc-swarm/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [mafintosh/signalhub](https://github.com/mafintosh/signalhub/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [mafintosh/hyperdb](https://github.com/mafintosh/hyperdb/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [beakerbrowser/hashbase](https://github.com/beakerbrowser/hashbase/issues)
+
+* TODO: dig for simulation-worthy issues
