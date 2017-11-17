@@ -25,3 +25,11 @@ This wiki page is for collecting notes on network-related problems that might be
 ## [mafintosh/hypercore](https://github.com/mafintosh/hypercore/issues)
 
 * TODO: dig for simulation-worthy issues
+
+## [mafintosh/discovery-swarm](https://github.com/mafintosh/discovery-swarm/issues)
+
+* TODO: dig for simulation-worthy issues
+
+## [maxogden/discovery-channel](https://github.com/maxogden/discovery-channel/issues)
+
+* TODO: dig for simulation-worthy issues
