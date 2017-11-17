@@ -41,3 +41,8 @@ This wiki page is for collecting notes on network-related problems that might be
 ## [mafintosh/discovery-swarm](https://github.com/mafintosh/discovery-swarm/issues)
 
 * TODO: dig for simulation-worthy issues
+
+## [webtorrent/bittorrent-dht](https://github.com/webtorrent/bittorrent-dht/issues)
+
+* TODO: dig for simulation-worthy issues
+
