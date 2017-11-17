@@ -106,6 +106,10 @@ This wiki page is for collecting notes on network-related problems that might be
 
 * TODO: dig for simulation-worthy issues
 
+## [creationix/host-dat](https://github.com/creationix/host-dat/issues)
+
+* TODO: dig for simulation-worthy issues
+
 ## [codeforscience/sciencefair](https://github.com/codeforscience/sciencefair/issues)
 
 * TODO: dig for simulation-worthy issues
