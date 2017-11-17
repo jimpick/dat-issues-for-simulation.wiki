@@ -4,6 +4,10 @@ This wiki page is for collecting notes on network-related problems that might be
 
 * hashbase.io timeout problem (see irc #dat channel)
 
+# Ecosystem maps
+
+* http://awesome.datproject.org/
+
 # Issues to investigate (by repo)
 
 ## [datproject/dat](https://github.com/datproject/dat/issues)
