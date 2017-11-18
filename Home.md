@@ -134,7 +134,7 @@ This wiki page is for collecting notes on network-related problems that might be
 
 * TODO: dig for simulation-worthy issues
 
-## [](https://github.com/staltz/dat-installer/issues)
+## [staltz/dat-installer](https://github.com/staltz/dat-installer/issues)
 
 * TODO: dig for simulation-worthy issues
 
